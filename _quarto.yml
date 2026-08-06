@@ -43,7 +43,7 @@ website:
         href: https://github.com/Carl6231/scop-studio-site
         aria-label: "GitHub repository"
   page-footer:
-    left: "SCOP Studio · Research Use Only · source __SITE_COMMIT__ · build __SITE_BUILD_TIME__"
+    left: "SCOP Studio · Research Use Only · source SITE_COMMIT_PLACEHOLDER · build SITE_BUILD_TIME_PLACEHOLDER"
     right:
       - text: "SCOP Learn"
         href: https://carl6231.github.io/scop-learn/
