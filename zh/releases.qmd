@@ -5,7 +5,7 @@ lang: zh
 
 ## 发布状态
 
-<span class="status-badge">公开版本准备中</span>
+<span class="status-badge">公开信息站已上线 · 应用版本仍需门禁</span>
 
 公开信息站与桌面应用独立发布。网页上线不等于可下载应用已经通过打包、签名、运行时、容量、隐私和生产门槛。
 

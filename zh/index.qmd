@@ -1,5 +1,6 @@
 ---
 lang: zh
+pagetitle: "SCOP Studio"
 ---
 
 ::: {.hero-scop}
@@ -9,7 +10,7 @@ lang: zh
 
 SCOP Studio 面向希望在本地完成、复核和汇报单细胞分析的研究者：先确认输入，再执行有边界的工作流，最后一起查看证据和解释范围。
 
-<span class="status-badge">公开版本准备中</span>
+<span class="status-badge">公开信息站已上线 · 应用版本仍需门禁</span>
 :::
 
 ::: {.grid .gap-4 .mb-5}
