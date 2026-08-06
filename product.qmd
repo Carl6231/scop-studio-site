@@ -1,0 +1,38 @@
+---
+title: "Product fit"
+---
+
+## What SCOP Studio is
+
+SCOP Studio is a desktop-oriented research workspace around a bounded SCOP/Seurat workflow. Its central promise is not “every method in one click”; it is a traceable path from supported input to interpretable, reviewable artifacts.
+
+## Who it is for
+
+- Single-cell researchers who can describe the biological question and inspect standard plots.
+- Research groups that want a repeatable local workflow with explicit inputs and outputs.
+- Learners who want a guided route before moving to package-level customization.
+- Reviewers and leads who need a clear record of the workflow, environment, and interpretation boundary.
+
+## Who it is not for
+
+- A clinical decision system or diagnostic tool.
+- A replacement for experimental design, statistical review, or domain expertise.
+- An arbitrary-file conversion service.
+- A promise that every SCOP backend is bundled, measured, or available in the first release.
+- A hosted upload service for private research data.
+
+## The first supported shape
+
+The release candidate is intentionally narrow: one human, one single-sample, gene-expression filtered feature-barcode H5 input, processed by a fixed measured workflow on a supported Mac. Other formats and multi-sample designs remain visible as compatibility states until separately qualified.
+
+## What success looks like
+
+1. The input is qualified before a run is created.
+2. The workflow is owned by one run supervisor.
+3. Results include artifacts, metadata, and a review boundary.
+4. Cancellation and failure remain honest terminal states.
+5. Exports are classified before leaving the local profile.
+
+## Learn alongside the product
+
+The product site explains the experience. [SCOP Learn](https://carl6231.github.io/scop-learn/) explains the package-level concepts and code. The [upstream reference](https://mengxu98.github.io/scop/reference/) remains the function-level authority.

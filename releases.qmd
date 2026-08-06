@@ -1,0 +1,33 @@
+---
+title: "Releases and limitations"
+---
+
+## Release state
+
+<span class="status-badge">Pre-release</span>
+
+The public information site is deployed independently from the desktop application. A public page is not evidence that a downloadable application has passed packaging, signing, runtime, capacity, privacy, and production gates.
+
+## Download policy
+
+The download action will appear only when an architecture-specific release record contains:
+
+- A matching source snapshot and execution payload.
+- A verified bundled scientific runtime.
+- Measured supported workload rows.
+- Signed, notarized, and Gatekeeper-checked artifacts.
+- Corresponding source, notices, licenses, citations, and SBOM evidence.
+- Final site claims and production re-fetch hashes.
+
+Until then, this page remains a learning and product-information surface with no hidden download target.
+
+## Known limitations
+
+- Support is limited to the exact release rows that have been measured.
+- Heavy optional backends may require separate qualification.
+- Exploratory single-cell output is not clinical evidence.
+- Global uptime and regional service levels are not claimed for a static public site.
+
+## Version links
+
+When a release exists, each entry will include its version, date, supported rows, limitations, source identity, artifact hashes, and rollback target. Unknown legal, licensing, support, and operator facts remain pending rather than being filled with generic marketing copy.

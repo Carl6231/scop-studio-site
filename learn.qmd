@@ -1,0 +1,22 @@
+---
+title: "Learning center"
+---
+
+## Two layers of learning
+
+The product site teaches the Studio journey: supported input, qualification, run states, Results Center, Evidence Boundary, failure, recovery, and safe export.
+
+The separate [SCOP Learn site](https://carl6231.github.io/scop-learn/) teaches the SCOP R package in detail: biological rationale, R code, expected insights, complete cases, and troubleshooting.
+
+## Recommended route
+
+1. Read [Product fit](product.qmd).
+2. Follow [How it works](workflow.qmd).
+3. Open [SCOP Learn: Start here](https://carl6231.github.io/scop-learn/start-here.html).
+4. Work through the [single-cell case](https://carl6231.github.io/scop-learn/single-cell-case.html).
+5. Continue to the [spatial case](https://carl6231.github.io/scop-learn/spatial-case.html).
+6. Keep the [upstream function reference](https://mengxu98.github.io/scop/reference/) open when adapting code.
+
+## A learner's rule
+
+Never copy a plot into a report without recording the input, workflow, software identity, and interpretation boundary that produced it.

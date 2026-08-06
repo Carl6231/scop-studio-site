@@ -1,0 +1,9 @@
+---
+title: "Page not found"
+---
+
+The page you requested is not in this release of the site.
+
+- Return to the [SCOP Studio home page](index.qmd).
+- Open the [SCOP Learn teaching site](https://carl6231.github.io/scop-learn/).
+- Visit the [upstream SCOP reference](https://mengxu98.github.io/scop/reference/).

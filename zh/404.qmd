@@ -1,0 +1,10 @@
+---
+title: "页面不存在"
+lang: zh
+---
+
+你访问的页面不在当前版本的网站中。
+
+- 返回 [SCOP Studio 首页](index.html)。
+- 打开 [SCOP Learn 教学站](https://carl6231.github.io/scop-learn/zh/)。
+- 查看 [SCOP 上游参考](https://mengxu98.github.io/scop/reference/)。

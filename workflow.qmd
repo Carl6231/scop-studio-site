@@ -1,0 +1,26 @@
+---
+title: "How it works"
+---
+
+## One bounded journey
+
+The product journey is organized around decisions a researcher can review:
+
+1. **Select** a local input through the native file authority.
+2. **Qualify** its structure, species, scope, and capacity before creating a run.
+3. **Start** a separately recorded run with a fixed execution profile.
+4. **Observe** scientific progress and worker health as different signals.
+5. **Review** results, limitations, and the Evidence Boundary together.
+6. **Export** only an allowlisted, classified package when sharing is intentional.
+
+## Why qualification is separate
+
+The product should not make “a file exists” look like “this file is supported.” Qualification verifies the real matrix shape, feature types, sample count, species, release identity, and matched workload envelope before resource-intensive work begins.
+
+## Why evidence has a boundary
+
+Single-cell workflows can reveal patterns at the cell or cluster level. They do not automatically support patient-level, clinical, treatment, or causal claims. The Results Center is designed to keep that distinction next to the output rather than hiding it in a legal page.
+
+## Learn the package workflow
+
+The corresponding R-package path is documented in [SCOP Learn](https://carl6231.github.io/scop-learn/), including a complete single-cell case and a complete spatial case.

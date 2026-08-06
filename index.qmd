@@ -1,0 +1,73 @@
+---
+---
+
+::: {.hero-scop}
+<div class="eyebrow">SCOP Studio · public information</div>
+
+# Make the workflow explain itself.
+
+SCOP Studio is designed to turn a supported single-cell input into a reviewable analysis journey: qualify the input, run a bounded workflow, inspect the evidence, and report what the data can actually support.
+
+<span class="status-badge">Public release in preparation</span>
+:::
+
+::: {.grid .gap-4 .mb-5}
+::: {.g-col-12 .g-col-md-4}
+::: {.proof-strip}
+**Local-first**
+
+Research inputs stay on the machine for the supported workflow. Release and update traffic are disclosed separately.
+:::
+:::
+::: {.g-col-12 .g-col-md-4}
+::: {.proof-strip}
+**Evidence-bound**
+
+Results are shown with a visible boundary between exploratory cell-level output and stronger study claims.
+:::
+:::
+::: {.g-col-12 .g-col-md-4}
+::: {.proof-strip}
+**Learnable**
+
+The product journey and the SCOP package curriculum are connected without confusing their scopes.
+:::
+:::
+:::
+
+## Start with the right question
+
+SCOP Studio is being prepared for researchers who want a guided, local workflow rather than a collection of disconnected scripts. Before a download can be promoted, the exact supported input, platform, runtime, packaging, privacy, and release evidence must agree.
+
+::: {.grid .gap-4}
+::: {.g-col-12 .g-col-md-6}
+::: {.feature-card}
+## Understand the product
+
+[See who SCOP Studio is for and how the journey is structured.](product.qmd)
+:::
+:::
+::: {.g-col-12 .g-col-md-6}
+::: {.feature-card}
+## Learn the science
+
+[Open SCOP Learn for the detailed R-package tutorials and complete cases.](https://carl6231.github.io/scop-learn/)
+:::
+:::
+:::
+
+## A precise promise
+
+The first public release will publish only measured support rows and verified artifacts. If a capability is not qualified, it is labeled as compatible input, planned, unsupported, or unknown—not quietly implied by a polished page.
+
+::: {.callout-note}
+This site is for research education and product information. It does not provide clinical diagnosis, treatment advice, or a guarantee that an arbitrary dataset will run.
+:::
+
+## Explore
+
+- [Product fit and boundaries](product.qmd)
+- [How the workflow is organized](workflow.qmd)
+- [Trust, privacy, and evidence](trust.qmd)
+- [Learning center](learn.qmd)
+- [Release state and known limitations](releases.qmd)

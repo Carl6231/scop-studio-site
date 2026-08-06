@@ -1,0 +1,41 @@
+---
+title: "Trust and evidence"
+---
+
+## Current state
+
+<span class="status-badge">Pre-release evidence collection</span>
+
+This public site is useful before the application release, but it does not turn preparation into a release claim. The download action remains unavailable until the exact artifacts, runtime, support measurements, packaging, source, compliance, and production checks agree.
+
+## Trust surfaces
+
+### Local data boundary
+
+The supported analysis is intended to run locally. Any release/update network traffic must be described separately from analysis egress. No page on this site asks visitors to upload their research data.
+
+### Evidence boundary
+
+Product output is exploratory research evidence unless the study design and downstream review justify a stronger claim. SCOP Studio cannot turn a cell-level pattern into a clinical conclusion.
+
+### Reproducibility boundary
+
+An accepted release binds the application, execution-affecting runtime, workflow configuration, support envelope, source snapshot, and site claims. A screenshot or a successful local run alone is not release evidence.
+
+### Export boundary
+
+Support, evidence, and local technical archives are separate profiles. The product must not silently include raw paths, private identifiers, tokens, or unclassified log content in a shareable package.
+
+## What is not yet claimed
+
+- No universal hardware or runtime guarantee.
+- No clinical or diagnostic use.
+- No arbitrary input-format support.
+- No global availability or service-level guarantee.
+- No commercial checkout or hosted SaaS service on GitHub Pages.
+
+## Sources
+
+- [SCOP Learn reproducibility notes](https://carl6231.github.io/scop-learn/reproducibility.html)
+- [SCOP upstream reference](https://mengxu98.github.io/scop/reference/)
+- [SCOP Studio application source](https://github.com/Carl6231/scop-studio)

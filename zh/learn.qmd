@@ -1,0 +1,23 @@
+---
+title: "学习中心"
+lang: zh
+---
+
+## 两层学习
+
+产品站讲 Studio 路径：支持的输入、资格判断、运行状态、结果中心、证据边界、失败、恢复和安全导出。
+
+独立的 [SCOP Learn](https://carl6231.github.io/scop-learn/zh/) 讲 SCOP R 包：生物学原理、R 代码、预期洞察、完整案例和故障排查。
+
+## 推荐路径
+
+1. 阅读[产品适用范围](product.html)。
+2. 按照[工作流说明](workflow.html)理解步骤。
+3. 打开 [SCOP Learn：从这里开始](https://carl6231.github.io/scop-learn/zh/start-here.html)。
+4. 完成[单细胞案例](https://carl6231.github.io/scop-learn/zh/single-cell-case.html)。
+5. 继续[空间案例](https://carl6231.github.io/scop-learn/zh/spatial-case.html)。
+6. 修改代码时保留[上游函数参考](https://mengxu98.github.io/scop/reference/)。
+
+## 学习者规则
+
+不要在报告中直接使用一张图，除非同时记录生成它的输入、工作流、软件身份和解释边界。
