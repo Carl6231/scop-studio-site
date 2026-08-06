@@ -7,4 +7,12 @@ Rollback policy for `Carl6231/scop-studio-site`:
 3. Verify the public root, `/zh/` root, 404 route, search index, and product/trust pages after rollback.
 4. Record the restored commit, deployment run, public URL checks, and reason in this file.
 
-The initial production commit and deployment run are filled after the first public deployment. No manual edits to a compiled Pages branch are permitted.
+## Initial production record
+
+- Known-good commit: `5ecaca8493cbbf61c21749beac463ff20bc8a83e`
+- Successful Pages workflow run: `31127536210` ([run](https://github.com/Carl6231/scop-studio-site/actions/runs/31127536210))
+- Successful Pages deployment: `5784616825` (environment `github-pages`, ref `main`)
+- Production root: <https://carl6231.github.io/scop-studio-site/> — HTTP 200
+- Simplified Chinese root: <https://carl6231.github.io/scop-studio-site/zh/> — HTTP 200
+- 404 route: <https://carl6231.github.io/scop-studio-site/404.html> — HTTP 200
+- Production browser checks: root/Chinese route headings, stamped commit, search, and 390px overflow checks passed.
