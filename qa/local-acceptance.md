@@ -19,3 +19,5 @@ Checks completed on 2026-08-07:
 - Product claim review: PASS for pre-release wording; no download action, checkout, payment, SaaS, clinical, universal-capacity, or service-level claim is exposed.
 
 This record proves the site candidate, not a desktop application release. The download remains gated by the separate Studio release evidence record.
+
+Production re-check after Pages deployment: root, `/zh/`, and `404.html` returned HTTP 200; both language titles, search, stamped commit, public-site status copy, and 390px mobile overflow checks passed.
