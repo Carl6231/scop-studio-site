@@ -1,4 +1,5 @@
 ---
+pagetitle: "SCOP Studio"
 ---
 
 ::: {.hero-scop}
@@ -8,7 +9,7 @@
 
 SCOP Studio is designed to turn a supported single-cell input into a reviewable analysis journey: qualify the input, run a bounded workflow, inspect the evidence, and report what the data can actually support.
 
-<span class="status-badge">Public release in preparation</span>
+<span class="status-badge">Public information site live · app release gated</span>
 :::
 
 ::: {.grid .gap-4 .mb-5}
