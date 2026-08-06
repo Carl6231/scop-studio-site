@@ -16,3 +16,11 @@ Rollback policy for `Carl6231/scop-studio-site`:
 - Simplified Chinese root: <https://carl6231.github.io/scop-studio-site/zh/> — HTTP 200
 - 404 route: <https://carl6231.github.io/scop-studio-site/404.html> — HTTP 200
 - Production browser checks: root/Chinese route headings, stamped commit, search, and 390px overflow checks passed.
+
+## Current production record
+
+- Current deployed commit: `c25866a8e147f5279cef00177fc86e1bacc292d`
+- Successful Pages workflow run: `31128230262` ([run](https://github.com/Carl6231/scop-studio-site/actions/runs/31128230262))
+- Successful Pages deployment: `5784991571` (environment `github-pages`, ref `main`)
+- The deployment labels the public information site as live while keeping the downloadable application release gated.
+- English and Chinese home browser titles are explicitly `SCOP Studio`.
