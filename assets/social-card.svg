@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">SCOP Studio</title>
+  <desc id="desc">Evidence-bound local-first single-cell research workflow.</desc>
+  <rect width="1200" height="630" fill="#07111f"/>
+  <circle cx="1030" cy="150" r="270" fill="#0e7490" opacity="0.34"/>
+  <circle cx="1120" cy="530" r="310" fill="#f59e0b" opacity="0.2"/>
+  <rect x="86" y="88" width="14" height="454" rx="7" fill="#0e7490"/>
+  <text x="148" y="270" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="82" font-weight="700">SCOP Studio</text>
+  <text x="152" y="350" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="34">Evidence-bound local-first workflows</text>
+  <text x="152" y="410" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="26">Qualify · run · review · explain</text>
+</svg>
