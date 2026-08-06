@@ -19,8 +19,10 @@ Rollback policy for `Carl6231/scop-studio-site`:
 
 ## Current production record
 
-- Current deployed commit: `c25866a8e147f5279cef00177fc86e1bacc292d`
-- Successful Pages workflow run: `31128230262` ([run](https://github.com/Carl6231/scop-studio-site/actions/runs/31128230262))
-- Successful Pages deployment: `5784991571` (environment `github-pages`, ref `main`)
+- Current deployed commit: `2e010889e01d380109d09fff800497591e0732d4`
+- Successful quality workflow run: `31129179022` ([run](https://github.com/Carl6231/scop-studio-site/actions/runs/31129179022))
+- Successful Pages workflow run: `31129203011` ([run](https://github.com/Carl6231/scop-studio-site/actions/runs/31129203011))
+- Successful Pages deployment: `5785563396` (environment `github-pages`, ref `main`)
+- Production verification: root, `/zh/`, and `404.html` returned HTTP 200; canonical/alternate metadata, PNG social card, favicon, search, stamped commit, keyboard skip link, 390px overflow, no-JavaScript content, and axe-core home audits passed.
 - The deployment labels the public information site as live while keeping the downloadable application release gated.
 - English and Chinese home browser titles are explicitly `SCOP Studio`.
